@@ -1,0 +1,10 @@
+<group name="ids,suricata,">
+  <rule id="100100" level="7">
+    <if_sid>86601</if_sid>
+    <field name="alert.signature_id">^1000001$</field>
+    <description>LAB Escaneo de puertos desde $(src_ip) hacia $(dest_ip)</description>
+    <mitre>
+      <id>T1046</id>
+    </mitre>
+  </rule>
+</group>

@@ -1,0 +1,5 @@
+<!-- Dentro de <ossec_config> en /var/ossec/etc/ossec.conf del agente -->
+<localfile>
+  <location>/var/log/suricata/eve.json</location>
+  <log_format>json</log_format>
+</localfile>
