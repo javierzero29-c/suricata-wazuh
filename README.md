@@ -90,6 +90,13 @@ En el panel de Wazuh, con el filtro `rule.id: 100100`.
 - Vigila una sola máquina.
 - Todavía falta reducir el ruido de las alertas `SURICATA STREAM`.
 
+## Uso de IA
+
+Me ayudé con IA (Claude) para aprender y avanzar en este proyecto:
+
+- **Con ayuda de la IA:** el script que instaló Suricata, la estructura base de las reglas, las explicaciones y el borrador de este README.
+- **Lo que hice yo:** conectar el agente con Suricata, elegir y completar los valores de las dos reglas (qué contar, el umbral y el nivel), lanzar el escaneo y comprobar las alertas.
+
 ## Qué aprendí
 
 - Suricata ve IP y puertos, pero no a qué cuenta quieren entrar. Ese dato está en los registros de SSH, y por eso conviene juntar las dos fuentes en un SIEM.
